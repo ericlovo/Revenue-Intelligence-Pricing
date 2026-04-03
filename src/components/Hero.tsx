@@ -12,14 +12,14 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8 }}
       >
-        <img src={logoPerformanceLabs} alt="PerformanceLabs" className="w-[77px] h-[77px] md:w-24 md:h-24 rounded-lg" />
+        <img src={logoPerformanceLabs} alt="PerformanceLabs" className="w-[77px] h-[77px] md:w-24 md:h-24 rounded-lg mix-blend-lighten" />
         <div className="h-14 md:h-16 w-px bg-white/20" />
         <img src={logoAplora} alt="Aplora.ai" className="w-[51px] h-[51px] md:w-16 md:h-16 ml-8" />
       </motion.div>
 
       {/* Title */}
       <motion.h1
-        className="text-3xl md:text-4xl font-bold tracking-tight text-text-primary mb-2"
+        className="text-4xl md:text-5xl font-bold tracking-tight text-text-primary mb-3"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.1 }}
@@ -29,7 +29,7 @@ export default function Hero() {
 
       {/* Subtitle */}
       <motion.p
-        className="text-base md:text-lg text-text-secondary mb-8"
+        className="text-lg md:text-xl text-text-secondary mb-10"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.2 }}
@@ -37,14 +37,13 @@ export default function Hero() {
         Investment & Value Guide
       </motion.p>
 
-      {/* Tagline */}
       <motion.p
-        className="text-base md:text-lg text-text-secondary max-w-2xl mx-auto leading-relaxed italic"
+        className="text-text-secondary text-lg md:text-xl leading-relaxed max-w-3xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.3 }}
       >
-        "Your data infrastructure should be a <span className="text-text-primary">competitive weapon</span>, not a reporting obligation."
+        Every organization we work with faces the same core problem: <span className="text-text-primary font-semibold">critical revenue data is fragmented across systems that don't talk to each other.</span> The result is stale reports, missed signals, and decisions made on incomplete information. What we build isn't another dashboard. It's a unified decision-making infrastructure that delivers ROI from week one.
       </motion.p>
     </section>
   );

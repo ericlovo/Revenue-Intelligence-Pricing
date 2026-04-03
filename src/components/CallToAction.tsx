@@ -4,7 +4,7 @@ export default function CallToAction() {
   return (
     <section className="py-16 md:py-20 text-center">
       <motion.h2
-        className="text-3xl md:text-4xl font-bold text-text-primary mb-4 tracking-tight"
+        className="text-4xl md:text-5xl font-bold text-text-primary mb-4 tracking-tight"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -14,7 +14,7 @@ export default function CallToAction() {
       </motion.h2>
 
       <motion.p
-        className="text-text-secondary text-base md:text-lg mb-8 max-w-xl mx-auto leading-relaxed"
+        className="text-text-secondary text-lg md:text-xl mb-12 whitespace-nowrap"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -25,7 +25,7 @@ export default function CallToAction() {
 
       <motion.a
         href="mailto:tony@performancelabs.ai"
-        className="inline-block text-accent text-base md:text-lg font-medium border-b border-accent/30 pb-0.5 hover:border-accent transition-colors"
+        className="inline-block text-accent text-lg md:text-xl font-medium border-b border-accent/30 pb-0.5 hover:border-accent transition-colors"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}

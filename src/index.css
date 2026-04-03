@@ -6,7 +6,7 @@
   --color-bg-card: #11121a;
   --color-border: rgba(255, 255, 255, 0.06);
   --color-border-hover: rgba(255, 255, 255, 0.12);
-  --color-accent: #5bb8f5;
+  --color-accent: #2377ff;
   --color-accent-muted: rgba(91, 184, 245, 0.15);
   --color-brand-orange: #faa840;
   --color-brand-red: #ef4537;
@@ -23,11 +23,13 @@ html {
 
 body {
   font-family: var(--font-body);
-  background: var(--color-bg);
+  background: linear-gradient(180deg, #050a12 0%, #0a1628 40%, #132d4a 100%);
+  background-attachment: fixed;
   color: var(--color-text-primary);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
 }
 
 .grid-bg {

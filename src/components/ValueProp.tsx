@@ -4,7 +4,7 @@ export default function ValueProp() {
   return (
     <section className="py-16 md:py-20 text-center">
       <motion.p
-        className="text-text-secondary text-base md:text-lg leading-relaxed max-w-2xl mx-auto"
+        className="text-text-secondary text-lg md:text-xl leading-relaxed max-w-3xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, margin: "-60px" }}

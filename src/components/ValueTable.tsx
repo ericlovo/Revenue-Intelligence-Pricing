@@ -13,7 +13,7 @@ export default function ValueTable() {
   return (
     <section className="py-16 md:py-20">
       <motion.p
-        className="text-text-tertiary text-sm font-medium tracking-widest uppercase mb-3 text-center"
+        className="text-text-tertiary text-base font-medium tracking-widest uppercase mb-3 text-center"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -22,7 +22,7 @@ export default function ValueTable() {
         Quantified Annual Value
       </motion.p>
       <motion.p
-        className="text-text-secondary text-sm mb-10 text-center"
+        className="text-text-secondary text-lg md:text-xl mb-10 text-center"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
         viewport={{ once: true }}
@@ -32,7 +32,7 @@ export default function ValueTable() {
       </motion.p>
 
       <motion.div
-        className="border border-border rounded-lg overflow-hidden max-w-2xl mx-auto"
+        className="border border-border rounded-lg overflow-hidden max-w-3xl mx-auto"
         initial={{ opacity: 0, y: 20 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
@@ -41,16 +41,16 @@ export default function ValueTable() {
         {rows.map((row, i) => (
           <div
             key={i}
-            className="flex items-center justify-between px-6 py-4 border-b border-border last:border-b-0"
+            className="flex items-center justify-between px-8 py-5 border-b border-border last:border-b-0"
           >
-            <span className="text-text-secondary text-sm">{row.label}</span>
-            <span className="text-text-primary text-sm font-semibold">{row.value}</span>
+            <span className="text-text-secondary text-lg md:text-xl">{row.label}</span>
+            <span className="text-text-primary text-lg md:text-xl font-semibold">{row.value}</span>
           </div>
         ))}
         {/* Total */}
-        <div className="flex items-center justify-between px-6 py-4 bg-accent/[0.03] border-t border-accent/20">
-          <span className="text-text-primary text-sm font-semibold">Total Annual Value</span>
-          <span className="text-accent text-base md:text-lg font-bold">{total}</span>
+        <div className="flex items-center justify-between px-8 py-5 bg-accent/[0.03] border-t border-accent/20">
+          <span className="text-text-primary text-lg md:text-xl font-semibold">Total Annual Value</span>
+          <span className="text-accent text-4xl md:text-5xl font-bold">{total}</span>
         </div>
       </motion.div>
     </section>
